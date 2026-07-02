@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "loading_programs"
+version = "0.1.0"
+description = "Mon exercice de chargement de modules"
+authors = ["Votre mramaros <mramaros@student.42antananarivo.mg>"]
+packages = [{include = "loading.py"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = "^2.1.0"
+numpy = "^1.25.0"
+matplotlib = "^3.7.2"
+requests = "^2.31.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
